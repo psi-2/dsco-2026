@@ -1,0 +1,14 @@
+{
+ "n_estimators": 5000,
+ "learning_rate": 0.03,
+ "num_leaves": 15,
+ "min_child_samples": 19,
+ "subsample": 0.6917268878103877,
+ "subsample_freq": 1,
+ "colsample_bytree": 0.40046998411167906,
+ "reg_lambda": 5.75955049813164,
+ "n_jobs": 8,
+ "reg_alpha": 0.0017145979851385087,
+ "min_split_gain": 0.3553834931574455,
+ "cat_smooth": 22.25519114855796
+}

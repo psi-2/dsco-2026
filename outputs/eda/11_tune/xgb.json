@@ -1,0 +1,13 @@
+{
+ "n_estimators": 5000,
+ "learning_rate": 0.03,
+ "max_depth": 3,
+ "min_child_weight": 1.1082132694216429,
+ "subsample": 0.8982245715105008,
+ "colsample_bytree": 0.34067287731254037,
+ "reg_lambda": 1.735252907360125,
+ "n_jobs": 8,
+ "max_cat_to_onehot": 1,
+ "reg_alpha": 4.0528994234812075,
+ "gamma": 0.7307413622089074
+}
