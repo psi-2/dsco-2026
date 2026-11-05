@@ -1,0 +1,7 @@
+ref,fileName,date,description,status,publicScore,privateScore
+57840543,submission.csv,2026-10-31 13:53:00.967000,Train-only CatBoost clean and fold-local ranks; nested F1 0.773825; sha 7e36b66a4e94eb84,SubmissionStatus.COMPLETE,0.78443,
+57470830,sub_v5.csv,2026-10-21 07:05:31.427000,,SubmissionStatus.COMPLETE,0.80150,
+56937907,sub_v1.csv,2026-10-08 05:56:48.370000,,SubmissionStatus.COMPLETE,0.79115,
+56878472,submission.csv,2026-10-06 10:44:53.667000,,SubmissionStatus.COMPLETE,0.78962,
+56878417,submission_EXP-036_lgbm_reg.csv,2026-10-06 10:41:56.853000,,SubmissionStatus.COMPLETE,0.78568,
+56801085,submission.csv,2026-10-03 15:22:58.613000,,SubmissionStatus.COMPLETE,0.78200,

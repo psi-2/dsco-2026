@@ -1,0 +1,439 @@
+{
+  "rerun_sha": "569ff8fe5e7717486879e67907ae1890093cc924eefd291e821b348b56336671",
+  "rerun_matches_notebook": false,
+  "rerun_label_counts": {
+    "0": 2825,
+    "1": 3677
+  },
+  "n_train": 26086,
+  "n_test": 6502,
+  "n_features": 62,
+  "n_cat": 8,
+  "target_counts": {
+    "0": 12333,
+    "1": 13753
+  },
+  "pos_rate": 0.5272,
+  "module_train": {
+    "m02": 6368,
+    "m04": 6303,
+    "m06": 5066,
+    "m03": 3568,
+    "m05": 2343,
+    "m07": 1836,
+    "m01": 602
+  },
+  "module_test": {
+    "m04": 1603,
+    "m02": 1536,
+    "m06": 1206,
+    "m03": 866,
+    "m05": 592,
+    "ggg": 372,
+    "m07": 181,
+    "m01": 146
+  },
+  "unique_raw_vs_norm": {
+    "mentah": {
+      "code_module": 8,
+      "code_presentation": 4,
+      "gender": 2,
+      "region": 13,
+      "highest_education": 6,
+      "imd_band": 11,
+      "age_band": 3,
+      "disability": 2
+    },
+    "setelah normalisasi": {
+      "code_module": 8,
+      "code_presentation": 4,
+      "gender": 2,
+      "region": 13,
+      "highest_education": 5,
+      "imd_band": 11,
+      "age_band": 3,
+      "disability": 2
+    }
+  },
+  "highest_education_raw": {
+    "train": {
+      "-": 279,
+      "A Level": 11201,
+      "A level": 0,
+      "HE Qualification": 3834,
+      "Lower Than A Level": 10533,
+      "Post Graduate Qualification": 239
+    },
+    "test": {
+      "-": 68,
+      "A Level": 0,
+      "A level": 2843,
+      "HE Qualification": 895,
+      "Lower Than A Level": 2622,
+      "Post Graduate Qualification": 74
+    }
+  },
+  "region_raw_labels": [
+    "Region 10",
+    "Region 3",
+    "Region 4",
+    "Region1",
+    "Region11",
+    "Region12",
+    "Region13",
+    "Region5",
+    "Region6",
+    "Region7",
+    "Region8",
+    "Region9",
+    "region2"
+  ],
+  "segments": {
+    "aktivitas placeholder": {
+      "n": 3737.0,
+      "risk": 0.9521
+    },
+    "aktivitas tercatat": {
+      "n": 22349.0,
+      "risk": 0.4562
+    },
+    "has_score = 0": {
+      "n": 10046.0,
+      "risk": 0.7183
+    },
+    "has_score = 1": {
+      "n": 16040.0,
+      "risk": 0.4075
+    },
+    "no_submission_by_cutoff = 1": {
+      "n": 5714.0,
+      "risk": 0.9398
+    },
+    "no_submission_by_cutoff = 0": {
+      "n": 20372.0,
+      "risk": 0.4115
+    }
+  },
+  "no_activity_share": {
+    "train": 0.1433,
+    "test": 0.1456
+  },
+  "no_activity_volume_mode": 182,
+  "imd": {
+    "-": {
+      "mean": 0.6042,
+      "size": 2797
+    },
+    "0-10%": {
+      "mean": 0.6496,
+      "size": 2671
+    },
+    "20-30%": {
+      "mean": 0.5931,
+      "size": 2939
+    },
+    "30-40%": {
+      "mean": 0.533,
+      "size": 2814
+    },
+    "40-50%": {
+      "mean": 0.5353,
+      "size": 2634
+    },
+    "50-60%": {
+      "mean": 0.5203,
+      "size": 2531
+    },
+    "60-70%": {
+      "mean": 0.4787,
+      "size": 2277
+    },
+    "70-80%": {
+      "mean": 0.4824,
+      "size": 2307
+    },
+    "80-90%": {
+      "mean": 0.4591,
+      "size": 2200
+    },
+    "90-100%": {
+      "mean": 0.4179,
+      "size": 2017
+    },
+    "?": {
+      "mean": 0.3359,
+      "size": 899
+    }
+  },
+  "course_risk": {
+    "m01_p12": 0.281,
+    "m01_p22": 0.3277,
+    "m02_p11": 0.5375,
+    "m02_p12": 0.5223,
+    "m02_p21": 0.5535,
+    "m02_p22": 0.4919,
+    "m03_p21": 0.6535,
+    "m03_p22": 0.5928,
+    "m04_p11": 0.5012,
+    "m04_p12": 0.5239,
+    "m04_p21": 0.5651,
+    "m04_p22": 0.5204,
+    "m05_p12": 0.4159,
+    "m05_p21": 0.4964,
+    "m05_p22": 0.4269,
+    "m06_p11": 0.6129,
+    "m06_p12": 0.5718,
+    "m06_p21": 0.5949,
+    "m06_p22": 0.5636,
+    "m07_p12": 0.3778,
+    "m07_p21": 0.4329,
+    "m07_p22": 0.4197
+  },
+  "univariate_auc_top": {
+    "no_submission_by_cutoff": 0.6813,
+    "active_days": 0.3455,
+    "assessment_completion_rate": 0.3503,
+    "has_score": 0.3524,
+    "assessment_completion_rate_Assessment_2": 0.357,
+    "interaction_volume": 0.3596,
+    "week4_interactions": 0.3632,
+    "last_activity_day": 0.3636,
+    "activity_span_days": 0.3642,
+    "early_interactions": 0.3672,
+    "week2_interactions": 0.37,
+    "late_interactions": 0.3708,
+    "avg_interactions_per_active_week": 0.3797,
+    "max_score": 0.3798,
+    "median_score": 0.381,
+    "avg_score": 0.381,
+    "min_score": 0.3833,
+    "week1_interactions": 0.3872,
+    "week3_interactions": 0.3896,
+    "unique_sites": 0.396
+  },
+  "constant_numeric": [
+    "submitted_Assessment_2",
+    "submitted_Assessment_1"
+  ],
+  "ks_max": {
+    "feature": "min_score",
+    "value": 0.0245
+  },
+  "adversarial_auc": {
+    "model_features": 0.552,
+    "module_routed": 0.5056
+  },
+  "exact_duplicate_rows_train": 8,
+  "routing": {
+    "ggg_rows": 372,
+    "ggg_to": {
+      "m07": 372
+    },
+    "isolated_run_rows": 0,
+    "isolated_run_detail": {},
+    "ggg_neighbour_votes": {
+      "m07": 366
+    }
+  },
+  "model_compare": {
+    "Logistic Regression": {
+      "auc": 0.8363,
+      "f1_05": 0.7537,
+      "f1_best": 0.7687,
+      "t_best": 0.41,
+      "seconds": 11.3328
+    },
+    "Random Forest": {
+      "auc": 0.8379,
+      "f1_05": 0.7514,
+      "f1_best": 0.7669,
+      "t_best": 0.39,
+      "seconds": 12.1316
+    },
+    "XGBoost": {
+      "auc": 0.8408,
+      "f1_05": 0.758,
+      "f1_best": 0.7703,
+      "t_best": 0.39,
+      "seconds": 3.5723
+    },
+    "LightGBM": {
+      "auc": 0.8409,
+      "f1_05": 0.7596,
+      "f1_best": 0.7707,
+      "t_best": 0.395,
+      "seconds": 6.3668
+    },
+    "CatBoost": {
+      "auc": 0.8446,
+      "f1_05": 0.7608,
+      "f1_best": 0.7732,
+      "t_best": 0.375,
+      "seconds": 19.9097
+    }
+  },
+  "cat_oof": {
+    "auc": 0.8446,
+    "pr_auc": 0.8775,
+    "t_best": 0.375,
+    "f1_best": 0.7732,
+    "f1_05": 0.7608,
+    "cm": [
+      [
+        7921,
+        4412
+      ],
+      [
+        2304,
+        11449
+      ]
+    ]
+  },
+  "iter_curve": {
+    "auc_at_345": 0.8448,
+    "best_iter": 368,
+    "best_auc": 0.8449,
+    "auc_at_100": 0.8403,
+    "auc_at_800": 0.8441
+  },
+  "importance_top": {
+    "no_submission_by_cutoff": 26.62,
+    "code_module": 5.463,
+    "active_days": 5.222,
+    "highest_education": 3.491,
+    "median_score": 3.095,
+    "last_activity_day": 2.849,
+    "early_interactions": 2.555,
+    "imd_band": 2.431,
+    "week4_interactions": 2.299,
+    "week2_interactions": 2.209,
+    "avg_score": 2.04,
+    "registration_days_from_start": 1.959,
+    "weighted_score_Assessment_2": 1.938,
+    "min_score": 1.875,
+    "max_score": 1.847
+  },
+  "oof_course_thresholds": {
+    "m01_p12": 0.32,
+    "m01_p22": 0.24,
+    "m02_p11": 0.4,
+    "m02_p12": 0.38,
+    "m02_p21": 0.44,
+    "m02_p22": 0.35,
+    "m03_p21": 0.515,
+    "m03_p22": 0.415,
+    "m04_p11": 0.385,
+    "m04_p12": 0.385,
+    "m04_p21": 0.395,
+    "m04_p22": 0.36,
+    "m05_p12": 0.355,
+    "m05_p21": 0.35,
+    "m05_p22": 0.435,
+    "m06_p11": 0.34,
+    "m06_p12": 0.415,
+    "m06_p21": 0.445,
+    "m06_p22": 0.325,
+    "m07_p12": 0.3,
+    "m07_p21": 0.295,
+    "m07_p22": 0.27
+  },
+  "threshold_summary": {
+    "min": 0.3052,
+    "max": 0.6936,
+    "median": 0.4207
+  },
+  "test_pred_counts": {
+    "0": 2825,
+    "1": 3677
+  },
+  "test_pos_rate": 0.5655,
+  "test_pos_rate_global_oof_threshold": 0.6126,
+  "ggg_effect": {
+    "ggg_mean_p": 0.544,
+    "ggg_pos_rate": 0.836,
+    "m07_raw_mean_p": 0.3456,
+    "m07_raw_pos_rate": 0.2818,
+    "ggg_mean_p_if_m07": 0.4345
+  },
+  "test_pos_rate_by_course": {
+    "m01_p12": 0.2857,
+    "m01_p22": 0.1014,
+    "m02_p11": 0.5439,
+    "m02_p12": 0.5383,
+    "m02_p21": 0.5518,
+    "m02_p22": 0.5195,
+    "m03_p21": 0.7147,
+    "m03_p22": 0.6065,
+    "m04_p11": 0.6657,
+    "m04_p12": 0.4565,
+    "m04_p21": 0.5994,
+    "m04_p22": 0.6079,
+    "m05_p12": 0.4663,
+    "m05_p21": 0.4,
+    "m05_p22": 0.4385,
+    "m06_p11": 0.6145,
+    "m06_p12": 0.5633,
+    "m06_p21": 0.7017,
+    "m06_p22": 0.5431,
+    "m07_p12": 0.6051,
+    "m07_p21": 0.686,
+    "m07_p22": 0.6755
+  },
+  "oof_segments": {
+    "aktivitas placeholder": {
+      "n": 3737,
+      "f1": 0.9759,
+      "auc": 0.9048,
+      "risk": 0.9521
+    },
+    "ada missed submission": {
+      "n": 2669,
+      "f1": 0.9396,
+      "auc": 0.7929,
+      "risk": 0.8854
+    },
+    "aktif, tanpa missed submission": {
+      "n": 19680,
+      "f1": 0.6396,
+      "auc": 0.7569,
+      "risk": 0.398
+    }
+  },
+  "oof_modules": {
+    "m01": {
+      "n": 602,
+      "f1": 0.546,
+      "auc": 0.7613
+    },
+    "m02": {
+      "n": 6368,
+      "f1": 0.7669,
+      "auc": 0.8437
+    },
+    "m03": {
+      "n": 3568,
+      "f1": 0.8348,
+      "auc": 0.8705
+    },
+    "m04": {
+      "n": 6159,
+      "f1": 0.7768,
+      "auc": 0.8454
+    },
+    "m05": {
+      "n": 2342,
+      "f1": 0.7187,
+      "auc": 0.8284
+    },
+    "m06": {
+      "n": 5066,
+      "f1": 0.816,
+      "auc": 0.8651
+    },
+    "m07": {
+      "n": 1981,
+      "f1": 0.5873,
+      "auc": 0.6866
+    }
+  }
+}

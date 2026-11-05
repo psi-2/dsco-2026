@@ -1,0 +1,114 @@
+{
+  "created_wib": "2026-10-31T20:27:03.399895+07:00",
+  "selection": {
+    "name": "cat_clean_rank",
+    "components": [
+      [
+        "cat",
+        "clean_rank",
+        false
+      ]
+    ],
+    "seeds": [
+      42,
+      137,
+      20261031
+    ],
+    "derived_name": null,
+    "strength": null,
+    "route": null,
+    "inference": "full_train_single",
+    "inference_model_seed": 42,
+    "calibration_cv_seed": 42,
+    "expected_sha256": "7e36b66a4e94eb846e83afa3a48ab3e36388bc61fffc9437457be020d4838c66",
+    "selection_source": "train nested CV only; no public-score selection",
+    "ablation_components": [
+      [
+        "cat",
+        "raw",
+        false
+      ],
+      [
+        "cat",
+        "clean",
+        false
+      ],
+      [
+        "lgb",
+        "raw",
+        false
+      ]
+    ]
+  },
+  "eligible_for_submission": true,
+  "promotion_deltas": [
+    {
+      "seed": 42,
+      "delta_f1": 0.002876638410919563,
+      "delta_hard": 0.0021211832053805724,
+      "delta_m07": 0.00827991687842733
+    },
+    {
+      "seed": 137,
+      "delta_f1": 0.0016083947203116011,
+      "delta_hard": 0.0011131248729941978,
+      "delta_m07": 0.00041336574816130955
+    },
+    {
+      "seed": 20261031,
+      "delta_f1": 0.00047596422771978286,
+      "delta_hard": -0.0029288297856900902,
+      "delta_m07": 0.007318631986692359
+    }
+  ],
+  "threshold": 0.375,
+  "calibration_metrics_not_independent": {
+    "f1": 0.7748836893401705,
+    "precision": 0.7269657193832038,
+    "recall": 0.8295644586635643,
+    "auc": 0.8453152484089199,
+    "n": 26086,
+    "positive_rate": 0.6016253929310741
+  },
+  "nested_f1_per_seed": [
+    0.77376576081355,
+    0.774437131970904,
+    0.7732726520479933
+  ],
+  "nested_f1_mean": 0.7738251816108157,
+  "nested_f1_seed_std": 0.0004772501063916756,
+  "submission_sha256": "7e36b66a4e94eb846e83afa3a48ab3e36388bc61fffc9437457be020d4838c66",
+  "input_sha256": {
+    "train.csv": "1d65730e2f8627089cdb4258941324ef0c5ac0d3d0c58045ee1d496218089788",
+    "test.csv": "7bcd123cefe6fb5329f06a5c6bc1aa3bd7ffe58fe9d275c251652bcca03d6ab9",
+    "sample_submission.csv": "0826a49b91f75d672f1fd9a61a491126f67803a988dcc35b4658e789ceb0b654"
+  },
+  "source_runs": [
+    "outputs/experiments/cat_clean_rank_42",
+    "outputs/experiments/cat_clean_rank_137",
+    "outputs/experiments/cat_clean_rank_20261031"
+  ],
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "scikit-learn": "1.9.1",
+    "catboost": "1.2.10",
+    "lightgbm": "4.7.0",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "submission_result": {
+    "ref": 57840543,
+    "file_name": "submission.csv",
+    "date_utc": "2026-10-31 13:53:00.967000",
+    "description": "Train-only CatBoost clean and fold-local ranks; nested F1 0.773825; sha 7e36b66a4e94eb84",
+    "status": "SubmissionStatus.COMPLETE",
+    "public_score": 0.78443,
+    "private_score": null,
+    "submission_sha256": "7e36b66a4e94eb846e83afa3a48ab3e36388bc61fffc9437457be020d4838c66",
+    "notebook_sha256": "1311ba1965d6207bdd1139de33b03baa6f6ccefa7fb4d34f6ff796485bd40582",
+    "used_today": 1,
+    "remaining_today": 2,
+    "selection_basis": "train nested CV; public score recorded after freezing"
+  }
+}

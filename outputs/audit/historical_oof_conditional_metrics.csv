@@ -1,0 +1,7 @@
+name,auc,f1_calibration,threshold,warning
+lgb,0.8473168844716182,0.7759449458795864,0.39250000000000007,"Conditional on source row order; old npy lacks row IDs, folds, seeds and input hash. Not nested evaluation."
+xgb,0.8476058110618017,0.7762201632624944,0.39,"Conditional on source row order; old npy lacks row IDs, folds, seeds and input hash. Not nested evaluation."
+cat,0.8474986659405077,0.7758782120192808,0.395,"Conditional on source row order; old npy lacks row IDs, folds, seeds and input hash. Not nested evaluation."
+logreg,0.8408915731050423,0.7717701021613733,0.4,"Conditional on source row order; old npy lacks row IDs, folds, seeds and input hash. Not nested evaluation."
+blend_gbdt,0.8482139002316349,0.7763888888888889,0.3975000000000001,"Conditional on source row order; old npy lacks row IDs, folds, seeds and input hash. Not nested evaluation."
+blend_all,0.8483180356088278,0.7761372005751762,0.4075000000000001,"Conditional on source row order; old npy lacks row IDs, folds, seeds and input hash. Not nested evaluation."

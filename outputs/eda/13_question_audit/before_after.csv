@@ -1,0 +1,6 @@
+feature,raw_missing,clean_missing,raw_median,clean_median
+interaction_volume,0,3737,182.0,182.0
+avg_score,0,10046,77.0,77.0
+avg_submission_delay,0,0,-1.0,-1.0
+weighted_score_total,0,0,4.25,4.25
+active_days,0,3737,10.0,10.0
