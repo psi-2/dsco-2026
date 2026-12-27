@@ -11,7 +11,7 @@ Early prediction of academic risk (`at_risk = 1`) from the first four weeks of d
 
 - Final notebook (train-only CatBoost): [`notebooks/final_train_only.ipynb`](notebooks/final_train_only.ipynb) (nested 5×3 CV F1 `0.7738 ± 0.0005`, public `0.78443`)
 - Final notebook (LightGBM + DAE-MLP blend): [`notebooks/dsco_lgbm_dae_pair_final.ipynb`](notebooks/dsco_lgbm_dae_pair_final.ipynb) (5-fold OOF F1 `0.77427`, AUC `0.84778`)
-- Methodology & presentation notes: [`docs/presentation.md`](docs/presentation.md), [`docs/method_notes.md`](docs/method_notes.md)
+- Methodology & competition context: [`docs/method_notes.md`](docs/method_notes.md), [`docs/context.md`](docs/context.md)
 
 ## Problem
 
@@ -60,7 +60,7 @@ Simulated 30%/70% public-private splits yield a public F1 standard deviation of 
 notebooks/   final end-to-end notebooks (train-only CatBoost; LightGBM + DAE-MLP blend)
 src/         shared preprocessing, CV utilities, and nested train-only training pipeline
 eda/         22 analysis, ablation, and stress-test scripts (see eda/README.md)
-docs/        competition description, methodology notes, and presentation summary
+docs/        competition description and methodology notes
 outputs/     EDA figures, ablation tables, and presentation plots
 results/     final submission, predicted probabilities, and run manifest (results/final/)
 ```
