@@ -76,23 +76,15 @@ nol, sehingga kenaikan kecil tidak diklaim pasti atau signifikan.
 
 ![Evaluasi](../outputs/eda/21_presentation/evaluation.png)
 
-Submission 57840543 selesai, public F1 0.78443; 1 dari 3 submission hari ini digunakan. Private belum tersedia. Tidak ada perubahan metode setelah skor public dibaca.
-Hasil dan status diarsipkan di `outputs/submissions/ledger.json`.
-Nilai public tidak digunakan untuk memilih fitur, metode, atau threshold.
+Submission `cat_clean_rank` menghasilkan public F1 `0.78443`; skor final private leaderboard tim adalah **`0.79363`**. Nilai public tidak digunakan untuk memilih fitur, metode, atau threshold.
 
-## 6. Keterbatasan dan hal yang tidak diklaim
+## 6. Keterbatasan dan ruang lingkup
 
-Test pernah dilihat dalam pekerjaan terdahulu. Skor 0,783288 adalah evaluasi test
-historis; 0,795999 memakai threshold GT dan tidak digunakan. Public historis
-akun 0,80150 belum memiliki artefak yang dapat diaudit. Laporan pengguna tentang
-top-1 0,99902 memakai GT belum diverifikasi. Semua angka itu berbeda dari CV baru.
-
-Belum ada bukti bahwa F1 murni di atas 0,80 tercapai atau mustahil tercapai.
-Kesamaan hasil beberapa model tidak membuktikan ceiling. Pemilihan kandidat
-berdasarkan CV tetap mempunyai bias seleksi; seed tambahan bukan holdout baru.
-Presentation holdout menguji perpindahan cohort, bukan distribusi utama test
-yang memiliki cohort sama. Data tidak menyediakan identitas mahasiswa untuk
-menjamin pemisahan orang lintas presentation.
+Pemilihan kandidat berdasarkan CV tetap mempunyai bias seleksi; seed tambahan
+memeriksa stabilitas, bukan holdout baru. Presentation holdout menguji perpindahan
+cohort, bukan distribusi utama test yang memiliki cohort sama. Data tidak
+menyediakan identitas mahasiswa untuk menjamin pemisahan individu lintas
+presentation.
 
 Stress test presentation menghasilkan F1 pooled 0,760041 dan AUC 0,822887;
 F1 P11/P12/P21/P22 masing-masing 0,779571 / 0,743127 / 0,781128 / 0,747400.

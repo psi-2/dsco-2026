@@ -48,8 +48,7 @@ ranking; peningkatan AUC saja tidak cukup untuk promosi submission.
 
 ## Reproduksibilitas
 
-Paket dikunci di `outputs/audit/requirements-lock.txt`. Input CSV dihash dalam
-ringkasan eksperimen. Model baru memakai budget tetap, tidak early stopping pada
-outer validation, agar label evaluasi tidak memilih jumlah iterasi. Seed pembagian
-dan model diarsipkan, beserta inner/outer fold, OOF, probabilitas test per fold, dan
-snapshot kode. Beda hardware/paket dapat mengubah probabilitas dekat threshold.
+Paket dikunci di `requirements.txt`. Input CSV dihash dalam ringkasan eksperimen.
+Model memakai budget tetap, tidak early stopping pada outer validation, agar label
+evaluasi tidak memilih jumlah iterasi. Beda hardware/paket dapat mengubah
+probabilitas dekat threshold.

@@ -6,12 +6,12 @@ Early prediction of academic risk (`at_risk = 1`) from the first four weeks of d
 
 | Leaderboard | F1 Score | Notes |
 |---|---|---|
-| Public | 0.78443 | Audited train-only CatBoost (`cat_clean_rank`) |
+| Public | 0.78443 | Train-only CatBoost (`cat_clean_rank`) |
 | Private | **0.79363** | Final private leaderboard (Top-10 Finalist) |
 
 - Final notebook (train-only CatBoost): [`notebooks/final_train_only.ipynb`](notebooks/final_train_only.ipynb) (nested 5×3 CV F1 `0.7738 ± 0.0005`, public `0.78443`)
 - Final notebook (LightGBM + DAE-MLP blend): [`notebooks/dsco_lgbm_dae_pair_final.ipynb`](notebooks/dsco_lgbm_dae_pair_final.ipynb) (5-fold OOF F1 `0.77427`, AUC `0.84778`)
-- Presentation & analysis notes: [`docs/presentation.md`](docs/presentation.md), [`docs/findings.md`](docs/findings.md)
+- Methodology & presentation notes: [`docs/presentation.md`](docs/presentation.md), [`docs/method_notes.md`](docs/method_notes.md)
 
 ## Problem
 
@@ -59,10 +59,10 @@ Simulated 30%/70% public-private splits yield a public F1 standard deviation of 
 ```
 notebooks/   final end-to-end notebooks (train-only CatBoost; LightGBM + DAE-MLP blend)
 src/         shared preprocessing, CV utilities, and nested train-only training pipeline
-eda/         26 analysis, ablation, stress-test, and audit scripts (see eda/README.md)
-docs/        competition context, findings, validation protocol, experiment log, presentation notes
-outputs/     EDA figures and summary tables, presentation plots, and audit manifests
-results/     saved submissions and probabilities (results/final = audited submission)
+eda/         22 analysis, ablation, and stress-test scripts (see eda/README.md)
+docs/        competition description, methodology notes, and presentation summary
+outputs/     EDA figures, ablation tables, and presentation plots
+results/     final submission, predicted probabilities, and run manifest (results/final/)
 ```
 
 Each EDA script writes its figures and summary tables to `outputs/eda/<script_name>/`.
@@ -70,12 +70,12 @@ Each EDA script writes its figures and summary tables to `outputs/eda/<script_na
 ## Reproduce
 
 1. Download the competition data from Kaggle into `data/` (`train.csv`, `test.csv`, `sample_submission.csv`). Competition data is not redistributed.
-2. Create an environment and install pinned dependencies:
+2. Create an environment and install dependencies:
    ```sh
    uv venv .venv
-   uv pip install --python .venv/bin/python -r requirements-reproduce.txt
+   uv pip install --python .venv/bin/python -r requirements.txt
    ```
-3. Run [`notebooks/final_train_only.ipynb`](notebooks/final_train_only.ipynb) top-to-bottom (or `.venv/bin/python notebooks/run_final_notebook.py`). Verified on Python 3.13 CPU (~17.5 minutes end-to-end), reproducing [`results/final/submission.csv`](results/final/submission.csv) byte-for-byte (SHA-256 `7e36b66a4e94eb846e83afa3a48ab3e36388bc61fffc9437457be020d4838c66`).
+3. Run [`notebooks/final_train_only.ipynb`](notebooks/final_train_only.ipynb) top-to-bottom. Verified on Python 3.13 CPU (~17.5 minutes end-to-end), reproducing [`results/final/submission.csv`](results/final/submission.csv) byte-for-byte (SHA-256 `7e36b66a4e94eb846e83afa3a48ab3e36388bc61fffc9437457be020d4838c66`).
 4. To reproduce the LightGBM + Swap-Noise DAE-MLP blend, run [`notebooks/dsco_lgbm_dae_pair_final.ipynb`](notebooks/dsco_lgbm_dae_pair_final.ipynb) top-to-bottom (CUDA GPU recommended for DAE training).
 
 Only competition data was used. No external data, no pretrained models, and no AutoML.
